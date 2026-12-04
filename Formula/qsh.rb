@@ -1,12 +1,12 @@
 class Qsh < Formula
   desc "Remote shell over QUIC with session resume across network changes"
   homepage "https://github.com/DaveDev42/qsh"
-  url "https://github.com/DaveDev42/qsh/releases/download/v0.10.0/qsh-v0.10.0-aarch64-apple-darwin.tar.gz"
+  url "https://github.com/DaveDev42/qsh/releases/download/v0.10.1/qsh-v0.10.1-aarch64-apple-darwin.tar.gz"
   # Kept explicit even though brew can scan it from the URL: qsh's
   # release.yml `homebrew-tap` job rewrites the version / url / sha256 lines
   # by regex on every tag push, so all three must stay one-per-line.
-  version "0.10.0"
-  sha256 "171fd9e8e41627a59eafcc96a2b92bfd4446b084667b61de16cd9e9a3d514fe2"
+  version "0.10.1"
+  sha256 "832f49908697f90df835fd0d417938beecd849c2524d1cdd645899895ef6eae3"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on arch: :arm64
